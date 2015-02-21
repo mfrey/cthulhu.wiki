@@ -15,8 +15,8 @@ The ``evaluation`` script in the repository allows to create ``Packet Recption R
     }
 }
 ```
-The directory entry points to the result directory which we want to consider for the evaluation (this typically the directory where the ``*.sca`` files reside. The ``plot`` entry allows to control the title of the plot (``title``), the labels of x- and y-axis (``xlabel,ylabel``) and the filename (``file``) of the script. Please be aware of the fact that you can control the file type as well - if you want to create a png over a pdf, just put an ``png`` instead of an ``pdf``. The ``std`` property creates an mean+/-std plot, e.g.
-
+The directory property points to the result directory which we want to consider for the evaluation (typically the directory where the ``*.sca`` files reside). The ``plot`` entry allows to control the title of the plot (``title``), the labels of x- and y-axis (``xlabel,ylabel``) and the filename (``file``) of the script. Please be aware of the fact that you can control the file type as well - if you want to create a png over a pdf, just put an ``png`` instead of an ``pdf`` at the end of the file name. The ``std`` property creates an mean+/-std plot, e.g.
+ 
 ![GTS/GTS Scenario](https://raw.githubusercontent.com/mfrey/cthulhu/master/gts-gts_std.png)
 
 or an plot which fills the space between the min/max of the values and draws the average.
