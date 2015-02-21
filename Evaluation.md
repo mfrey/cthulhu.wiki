@@ -6,7 +6,6 @@ The ``evaluation`` script in the repository allows to create ``Packet Recption R
         "title" : "Packet Reception Rate vs. Beacon Offset",
         "xlabel" : "Beacon Offset",
         "ylabel" : "Packet Reception Rate",
-        "file" : "csma-csma.pdf",
         "std" : true,
         "file" : "gts-gts.pdf"
     },
@@ -16,3 +15,4 @@ The ``evaluation`` script in the repository allows to create ``Packet Recption R
     }
 }
 ```
+The directory entry points to the result directory which we want to consider for the evaluation (this typically the directory where the ``*.sca`` files reside. The ``plot`` entry allows to control the title of the plot (``title``), the labels of x- and y-axis (``xlabel,ylabel``) and the filename (``file``) of the script. Please be aware of the fact that you can control the file type as well - if you want to create a png over a pdf, just put an ``png`` instead of an ``pdf``.
