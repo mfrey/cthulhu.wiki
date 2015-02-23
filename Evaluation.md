@@ -7,11 +7,11 @@ The ``evaluation`` script in the repository allows to create ``Packet Recption R
         "xlabel" : "Beacon Offset",
         "ylabel" : "Packet Reception Rate",
         "std" : true,
-        "file" : "gts-gts.pdf"
+        "file" : "csma-csma.pdf"
     },
     "network-properties" : {
-        "0" : "gts",
-        "1" : "gts"
+        "0" : "csma",
+        "1" : "csma"
     }
 }
 ```
