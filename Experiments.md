@@ -1,0 +1,2 @@
+## Data
+We provide the raw result data of our experiments in the [data directory](https://github.com/mfrey/cthulhu/tree/master/data) of the repository. We generated the plots using the ``evaluation`` script and custom configurations (in a JSON format). 
