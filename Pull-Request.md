@@ -388,3 +388,6 @@ added 802154_interference directory (copy from ting since there is no original 8
 ```
 
 ### Trivial
+* adding scenario directory 
+** ini files probably require cleanup/documentation (for the sake of clarity)
+** affected commits: TODO
